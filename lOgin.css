@@ -1,0 +1,93 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+img{
+    
+    height: fit-content;
+    width: fit-contenta;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #99c2ff;
+    font-family: sans-serif;
+}
+.container  {
+    max-width: 1280px;
+}   
+.login__form{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    min-height: 80vh;
+}
+.login__form__img img{
+    width: 100%;
+    height: 800%;
+object-fit: over ;
+}
+.login__form__right{
+    padding: 2rem;
+}
+.login__form__right{
+    margin-bottom: 2rem;
+}
+.login__form__right form input{
+   width: 150%;
+   margin-bottom: 1rem;
+   border: 2px solid #99c2ff;
+   padding:0.5rem;
+   border-radius: 5px;
+   outline: none;
+}
+.login__form__right form button{
+   background-color: rgb(39, 0, 195);
+   border: none;
+   color: white;
+   font-size: 1rem;
+   margin-top: 1rem;
+   padding: 0.7rem;
+   cursor: pointer;
+   transition: background 0.2s ease;
+ }
+ .login__form__right form label{
+   color: #4e5259;
+   font-size: 0.8rem;
+ }
+ .login__form__right form button:hover{
+    background-color: rgb(39, 0, 195);
+   
+  }
+  .login__form__right form input :focus{
+    border: 2px solid rgb(39, 0, 195);
+    box-shadow: 0 0 0px 2px rgba(108, 71, 255, 0.527);
+ }
+ @media screen and (min_weith:760px) {
+    .login__form{
+        display: flex;
+        flex-direction: row;
+        background-color: white;
+        border-radius: 600px;
+        overflow: hidden;
+    }
+ }
+ .login__form__right{
+    width: 140%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+ }
+ .login__form__img{
+width: 50%;
+ }
+ .login__form__img img{
+    height:400px;
+    width: 760px;
+    display: block;
+ } 
